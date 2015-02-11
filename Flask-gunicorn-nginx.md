@@ -12,10 +12,10 @@ proxy_pass http://localhost:8000 으로 하면 flask의 url과 연결이 꼬이�
 reference
 http://serverfault.com/questions/586586/nginx-redirect-via-proxy-rewrite-and-preserve-url
 
-
-    server {
-        location /jack/ {
-            proxy_pass http://localhost:3000/;
-        }
+'''
+server {
+    location /jack/ {
+        proxy_pass http://localhost:3000/;
     }
-
+}
+'''
